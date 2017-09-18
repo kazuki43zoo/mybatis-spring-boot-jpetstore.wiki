@@ -15,6 +15,6 @@ $ ./mvnw clean package
 ### Deploy to PWS(Cloud Foundry)
 
 ```
-$ cf push jpetstore -m 512m -p target/mybatis-spring-boot-jpetstore-1.1.0-SNAPSHOT.jar
+$ cf push jpetstore -m 350m -p target/mybatis-spring-boot-jpetstore-1.1.0-SNAPSHOT.jar
 ...
 ```
