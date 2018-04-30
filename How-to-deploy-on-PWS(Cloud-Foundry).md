@@ -1,3 +1,7 @@
+### Download and Install CLI
+
+https://github.com/cloudfoundry/cli/releases
+
 ### Login to PWS(Cloud Foundry)
 
 ```
